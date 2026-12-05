@@ -17,7 +17,7 @@ I work directly with each client, from the first call to a system running in pro
 
 | Project | What it does | Result |
 |:--|:--|:--|
-| **Evidence-backed KPI system** (La Falla D.F.) | Turns an organization's own documents into monthly KPIs for 7 areas, using RAG and a knowledge graph. Every figure links to its source; if evidence is missing, it says so. | Replaced hand-built spreadsheet reports. 232 test files gate every deploy. |
+| **Evidence-backed KPI system** (La Falla D.F.) · open demo: [evidence-kpi-engine](https://github.com/juankzzmail-star/evidence-kpi-engine) | Turns an organization's own documents into monthly KPIs for 7 areas, using RAG and a knowledge graph. Every figure links to its source; if evidence is missing, it says so. | Replaced hand-built spreadsheet reports. 232 test files gate every deploy. |
 | **LLM lead classification** | Classifies incoming leads with an LLM pipeline. | Days to minutes (80% less time), 500+ records with no manual work. |
 | **Profin workflow suite** | 5 orchestrated n8n workflows with sub-workflows across Trello, Google Drive, Slack and Gmail. | Lead scoring and document generation in production. |
 | **Financial KPI dashboard** | Real-time dashboard in React and TypeScript fed by n8n webhooks, plus invoices created in Zoho Books from Trello. | Replaced weekly manual reporting with live figures. |
