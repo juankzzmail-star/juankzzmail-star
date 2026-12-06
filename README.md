@@ -18,8 +18,8 @@ I work directly with each client, from the first call to a system running in pro
 | Project | What it does | Result |
 |:--|:--|:--|
 | **Evidence-backed KPI system** (La Falla D.F.) · open demo: [evidence-kpi-engine](https://github.com/juankzzmail-star/evidence-kpi-engine) | Turns an organization's own documents into monthly KPIs for 7 areas, using RAG and a knowledge graph. Every figure links to its source; if evidence is missing, it says so. | Replaced hand-built spreadsheet reports. 232 test files gate every deploy. |
-| **LLM lead classification** | Classifies incoming leads with an LLM pipeline. | Days to minutes (80% less time), 500+ records with no manual work. |
-| **Profin workflow suite** | 5 orchestrated n8n workflows with sub-workflows across Trello, Google Drive, Slack and Gmail. | Lead scoring and document generation in production. |
+| **LLM contact classification** · [workflow](https://github.com/juankzzmail-star/n8n-automation-workflows#2-llm-contact-classifier-batched) | Local rules first, then an LLM in batches of 15 with strict JSON output. | Days to minutes (80% less time), 500+ records with no manual work. |
+| **Case pipeline for a finance firm** · [workflows](https://github.com/juankzzmail-star/n8n-automation-workflows#1-case-pipeline-trello--google-docs--zoho-invoice) | 4 orchestrated n8n workflows: Tally intake, Trello list rules, legal documents from Google Docs templates, Zoho quote and invoice. | Running in production. |
 | **Financial KPI dashboard** | Real-time dashboard in React and TypeScript fed by n8n webhooks, plus invoices created in Zoho Books from Trello. | Replaced weekly manual reporting with live figures. |
 
 ### Stack
