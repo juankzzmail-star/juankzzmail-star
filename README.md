@@ -38,6 +38,6 @@ I work directly with each client, from the first call to a system running in pro
 
 ### Background
 
-Mechatronic Engineering student at Universidad Tecnológica de Pereira. Before my automation practice I spent six months at Ultimate Technology on building management systems (Modbus, BACnet, P&ID diagrams), where Python scripts cut manual data processing by about 60%.
+Background in Mechatronic Engineering (Universidad Tecnológica de Pereira). Before my automation work I spent six months at Ultimate Technology on building management systems (Modbus, BACnet, P&ID diagrams), where Python scripts cut manual data processing by about 60%.
 
 English C1 · Spanish native · German B1
